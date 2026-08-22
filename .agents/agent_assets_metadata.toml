@@ -1,0 +1,16 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "8dYMtTWL794qiI6HO-DPH"
+uri = "file://.conversation/GourdeArena-admin-payment-update.zip"
+type = "unspecified"
+title = "GourdeArena admin payment update"
+description = "Updated source ZIP with the new admin login and editable MonCash/Natcash payment numbers."
+logical_id = "bd90e6ba-c976-4fd8-b870-3c280d10111b"
+content_hash = "sha256:76a311a84e061cc0fa6f4dd34395e20aa215eeb8f7f63a529b07dce75c9f2984"
+size = 456102
+mtime_ms = 1787425040858
+storage_uri = "gcs://replit-rams-assets-reed/rams/assets/conversation:8bbbe1c1-597d-494d-909a-9ab8642036c6/bd90e6ba-c976-4fd8-b870-3c280d10111b/9925f3c0-b98f-4947-803e-95a4c55be687"
+storage_version_token = "1787425045019998"
+content_type = "application/octet-stream"
