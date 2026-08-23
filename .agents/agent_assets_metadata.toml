@@ -14,3 +14,17 @@ mtime_ms = 1787425040858
 storage_uri = "gcs://replit-rams-assets-reed/rams/assets/conversation:8bbbe1c1-597d-494d-909a-9ab8642036c6/bd90e6ba-c976-4fd8-b870-3c280d10111b/9925f3c0-b98f-4947-803e-95a4c55be687"
 storage_version_token = "1787425045019998"
 content_type = "application/octet-stream"
+
+[[outputs]]
+id = "Pk8Q8eZft7kiRv2y_HmnY"
+uri = "file://supabase/schema.sql"
+type = "unspecified"
+title = "GourdeArena Supabase setup"
+description = "SQL script to create the shared GourdeArena state table and its access policy in Supabase."
+logical_id = "77af29be-0d3a-49f0-9da4-d0b51e0ddf69"
+content_hash = "sha256:23e11f244930dba0552bc66036c507d25021174abe66eff939b8fa068c6093a7"
+size = 438
+mtime_ms = 1787427563064
+storage_uri = "gcs://replit-rams-assets-reed/rams/assets/repl:caa98d26-6653-4bdb-93b5-a3fbb5f6e532/77af29be-0d3a-49f0-9da4-d0b51e0ddf69/7cbabce3-eea8-4f26-a7d4-df4cc27d135a"
+storage_version_token = "1787427609879722"
+content_type = "application/octet-stream"
