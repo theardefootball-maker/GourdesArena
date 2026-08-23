@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "GourdeArena"
+description = "A bilingual Haitian eFootball Mobile tournament platform where players fund wallets, create wagered matches, chat, submit result proofs, and receive admin-managed payouts."
+version = "1.0.0"
+id = "artifacts/gourdearena"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18287
+
+[services.development]
+run = "pnpm --filter @workspace/gourdearena run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/gourdearena", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/gourdearena/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18287"
+BASE_PATH = "/"
